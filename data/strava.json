@@ -1,6 +1,6 @@
 {
   "source": "garmin_connect",
-  "updated_at": "2026-11-29T15:13:56.785520Z",
+  "updated_at": "2026-11-29T19:43:53.850656Z",
   "summary": {
     "ytd_distance_km": 3618.9,
     "ytd_elevation_m": 31514,
@@ -8868,8 +8868,8 @@
     },
     "run": {
       "done": false,
-      "distance_km": 6.2,
-      "moving_time_hr": 0.5,
+      "distance_km": 0,
+      "moving_time_hr": 0.0,
       "target_km": 10,
       "target_hr": 1
     },
@@ -8881,11 +8881,11 @@
       "target_hr": 1
     },
     "weight": {
-      "done": true,
-      "count": 1,
+      "done": false,
+      "count": 0,
       "target": 1,
       "parts": {
-        "chest": true,
+        "chest": false,
         "back": false,
         "legs": false,
         "shoulders": false,
@@ -8893,8 +8893,8 @@
       }
     },
     "hyrox": {
-      "done": true,
-      "count": 1,
+      "done": false,
+      "count": 0,
       "target": 1
     }
   },
