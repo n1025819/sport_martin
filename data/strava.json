@@ -1,6 +1,6 @@
 {
   "source": "garmin_connect",
-  "updated_at": "2026-11-30T09:15:53.078890Z",
+  "updated_at": "2026-11-30T18:35:52.571457Z",
   "summary": {
     "ytd_distance_km": 3618.9,
     "ytd_elevation_m": 31514,
@@ -8837,25 +8837,25 @@
     }
   ],
   "monthly_summary": {
-    "ride_km": 649.5,
-    "ride_hr": 24.7,
-    "run_km": 6.2,
-    "run_hr": 0.5,
+    "ride_km": 0,
+    "ride_hr": 0.0,
+    "run_km": 0,
+    "run_hr": 0.0,
     "swim_m": 0,
     "swim_hr": 0.0,
-    "weight_count": 8,
-    "weight_hr": 7.7,
-    "hyrox_count": 5,
-    "hyrox_hr": 4.4
+    "weight_count": 0,
+    "weight_hr": 0.0,
+    "hyrox_count": 0,
+    "hyrox_hr": 0.0
   },
   "monthly_goals": {
     "ride": {
-      "count": 3,
+      "count": 0,
       "target": 4,
-      "status": "warning"
+      "status": "danger"
     },
     "run": {
-      "count": 1,
+      "count": 0,
       "target": 4,
       "status": "danger"
     },
@@ -8865,14 +8865,14 @@
       "status": "danger"
     },
     "weight": {
-      "count": 8,
+      "count": 0,
       "target": 10,
-      "status": "warning"
+      "status": "danger"
     },
     "hyrox": {
-      "count": 5,
+      "count": 0,
       "target": 4,
-      "status": "done"
+      "status": "danger"
     }
   },
   "weekly_quest": {
