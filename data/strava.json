@@ -1,6 +1,6 @@
 {
   "source": "garmin_connect",
-  "updated_at": "2026-12-01T05:31:39.676348Z",
+  "updated_at": "2026-12-01T16:51:22.199871Z",
   "summary": {
     "ytd_distance_km": 3618.9,
     "ytd_elevation_m": 31514,
@@ -6209,6 +6209,40 @@
   ],
   "recent_weights": [
     {
+      "id": 25252608986,
+      "name": "肌力訓練",
+      "date": "2026-12-01",
+      "time": "13:03",
+      "moving_time_sec": 1537,
+      "moving_time_hr": 0.4,
+      "avg_heartrate": 102,
+      "max_heartrate": 151,
+      "calories_kcal": 232,
+      "description": null,
+      "source": "garmin_connect",
+      "source_activity_type": "strength_training",
+      "total_sets": 4,
+      "total_reps": 29,
+      "total_volume": null
+    },
+    {
+      "id": 25252608652,
+      "name": "肌力訓練",
+      "date": "2026-12-01",
+      "time": "08:15",
+      "moving_time_sec": 3143,
+      "moving_time_hr": 0.9,
+      "avg_heartrate": 78,
+      "max_heartrate": 113,
+      "calories_kcal": 206,
+      "description": null,
+      "source": "garmin_connect",
+      "source_activity_type": "strength_training",
+      "total_sets": 5,
+      "total_reps": 62,
+      "total_volume": null
+    },
+    {
       "id": 25240905811,
       "name": "重量訓練_胸",
       "date": "2026-11-30",
@@ -8834,6 +8868,28 @@
       "hyrox": {
         "count": 5
       }
+    },
+    {
+      "month": "2026-12",
+      "ride": {
+        "distance_km": 0,
+        "elevation_m": 0,
+        "count": 0
+      },
+      "run": {
+        "distance_km": 0,
+        "count": 0
+      },
+      "swim": {
+        "distance_km": 0,
+        "count": 0
+      },
+      "weight_training": {
+        "count": 2
+      },
+      "hyrox": {
+        "count": 0
+      }
     }
   ],
   "monthly_summary": {
@@ -8843,8 +8899,8 @@
     "run_hr": 0.0,
     "swim_m": 0,
     "swim_hr": 0.0,
-    "weight_count": 0,
-    "weight_hr": 0.0,
+    "weight_count": 2,
+    "weight_hr": 1.3,
     "hyrox_count": 0,
     "hyrox_hr": 0.0
   },
@@ -8865,7 +8921,7 @@
       "status": "danger"
     },
     "weight": {
-      "count": 0,
+      "count": 2,
       "target": 10,
       "status": "danger"
     },
@@ -8899,7 +8955,7 @@
     },
     "weight": {
       "done": true,
-      "count": 1,
+      "count": 3,
       "target": 1,
       "parts": {
         "chest": true,
