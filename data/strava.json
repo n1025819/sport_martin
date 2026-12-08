@@ -1,20 +1,48 @@
 {
   "source": "garmin_connect",
-  "updated_at": "2026-12-07T18:41:12.537207Z",
+  "updated_at": "2026-12-08T00:59:42.443939Z",
   "summary": {
-    "ytd_distance_km": 3651.4,
-    "ytd_elevation_m": 32254,
-    "ytd_rides": 76,
-    "ytd_moving_time_hr": 156.8,
+    "ytd_distance_km": 3681.2,
+    "ytd_elevation_m": 32901,
+    "ytd_rides": 77,
+    "ytd_moving_time_hr": 158.4,
     "ytd_run_distance_km": 353.6,
     "ytd_runs": 36,
     "ytd_swim_distance_km": 32.4,
     "ytd_swims": 17,
-    "all_time_distance_km": 6203.1,
-    "all_time_rides": 153,
-    "all_time_elevation_m": 57021
+    "all_time_distance_km": 6232.9,
+    "all_time_rides": 154,
+    "all_time_elevation_m": 57668
   },
   "recent_rides": [
+    {
+      "id": 25325926232,
+      "name": "內湖區 公路車",
+      "date": "2026-12-08",
+      "time": "06:29",
+      "moving_time_sec": 5719,
+      "moving_time_hr": 1.6,
+      "avg_heartrate": 104,
+      "max_heartrate": 138,
+      "calories_kcal": 1072,
+      "description": null,
+      "source": "garmin_connect",
+      "source_activity_type": "road_biking",
+      "distance_km": 29.77,
+      "avg_speed_kmh": 18.4,
+      "polyline": null,
+      "elevation_m": 647,
+      "avg_cadence_rpm": 71,
+      "avg_watts": 159,
+      "max_watts": 461,
+      "np_watts": 204,
+      "trainer": false,
+      "sport_type": "Ride",
+      "if_score": 0.857,
+      "tss": 117,
+      "top_laps": [],
+      "route_stream": []
+    },
     {
       "id": 25315620220,
       "name": "內湖區 公路車",
@@ -8962,9 +8990,9 @@
     {
       "month": "2026-12",
       "ride": {
-        "distance_km": 32.5,
-        "elevation_m": 740,
-        "count": 2
+        "distance_km": 62.3,
+        "elevation_m": 1387,
+        "count": 3
       },
       "run": {
         "distance_km": 0,
@@ -8983,8 +9011,8 @@
     }
   ],
   "monthly_summary": {
-    "ride_km": 32.5,
-    "ride_hr": 1.8,
+    "ride_km": 62.3,
+    "ride_hr": 3.4,
     "run_km": 0,
     "run_hr": 0.0,
     "swim_m": 0,
@@ -8996,7 +9024,7 @@
   },
   "monthly_goals": {
     "ride": {
-      "count": 2,
+      "count": 3,
       "target": 4,
       "status": "warning"
     },
@@ -9024,8 +9052,8 @@
   "weekly_quest": {
     "ride": {
       "done": true,
-      "distance_km": 23.3,
-      "moving_time_hr": 1.2,
+      "distance_km": 53.1,
+      "moving_time_hr": 2.8,
       "target_km": 30,
       "target_hr": 1
     },
