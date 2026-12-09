@@ -1,6 +1,6 @@
 {
   "source": "garmin_connect",
-  "updated_at": "2026-12-09T01:09:59.688402Z",
+  "updated_at": "2026-12-09T12:10:42.905803Z",
   "summary": {
     "ytd_distance_km": 3681.2,
     "ytd_elevation_m": 32901,
@@ -6293,6 +6293,23 @@
   ],
   "recent_weights": [
     {
+      "id": 25337695228,
+      "name": "重量訓練_胸",
+      "date": "2026-12-09",
+      "time": "07:43",
+      "moving_time_sec": 1927,
+      "moving_time_hr": 0.5,
+      "avg_heartrate": 91,
+      "max_heartrate": 130,
+      "calories_kcal": 310,
+      "description": null,
+      "source": "garmin_connect",
+      "source_activity_type": "strength_training",
+      "total_sets": 17,
+      "total_reps": 139,
+      "total_volume": null
+    },
+    {
       "id": 25252608986,
       "name": "肌力訓練",
       "date": "2026-12-01",
@@ -8284,6 +8301,23 @@
   ],
   "recent_hyrox": [
     {
+      "id": 25340944585,
+      "name": "Hyrox訓練",
+      "date": "2026-12-09",
+      "time": "18:12",
+      "moving_time_sec": 3214,
+      "moving_time_hr": 0.9,
+      "avg_heartrate": 122,
+      "max_heartrate": 172,
+      "calories_kcal": 523,
+      "description": null,
+      "source": "garmin_connect",
+      "source_activity_type": "strength_training",
+      "total_sets": 1,
+      "total_reps": 0,
+      "total_volume": null
+    },
+    {
       "id": 25318510654,
       "name": "Hyrox訓練",
       "date": "2026-12-07",
@@ -9003,10 +9037,10 @@
         "count": 0
       },
       "weight_training": {
-        "count": 2
+        "count": 3
       },
       "hyrox": {
-        "count": 2
+        "count": 3
       }
     }
   ],
@@ -9017,10 +9051,10 @@
     "run_hr": 0.0,
     "swim_m": 0,
     "swim_hr": 0.0,
-    "weight_count": 2,
-    "weight_hr": 1.3,
-    "hyrox_count": 2,
-    "hyrox_hr": 2.3
+    "weight_count": 3,
+    "weight_hr": 1.8,
+    "hyrox_count": 3,
+    "hyrox_hr": 3.2
   },
   "monthly_goals": {
     "ride": {
@@ -9039,12 +9073,12 @@
       "status": "danger"
     },
     "weight": {
-      "count": 2,
+      "count": 3,
       "target": 10,
       "status": "danger"
     },
     "hyrox": {
-      "count": 2,
+      "count": 3,
       "target": 4,
       "status": "warning"
     }
@@ -9072,11 +9106,11 @@
       "target_hr": 1
     },
     "weight": {
-      "done": false,
-      "count": 0,
+      "done": true,
+      "count": 1,
       "target": 1,
       "parts": {
-        "chest": false,
+        "chest": true,
         "back": false,
         "legs": false,
         "shoulders": false,
@@ -9085,7 +9119,7 @@
     },
     "hyrox": {
       "done": true,
-      "count": 1,
+      "count": 2,
       "target": 1
     }
   },
