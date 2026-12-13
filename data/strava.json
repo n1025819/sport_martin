@@ -1,13 +1,13 @@
 {
   "source": "garmin_connect",
-  "updated_at": "2026-12-12T21:43:05.218834Z",
+  "updated_at": "2026-12-13T03:36:15.147143Z",
   "summary": {
     "ytd_distance_km": 3681.2,
     "ytd_elevation_m": 32901,
     "ytd_rides": 77,
     "ytd_moving_time_hr": 158.4,
-    "ytd_run_distance_km": 353.6,
-    "ytd_runs": 36,
+    "ytd_run_distance_km": 359.4,
+    "ytd_runs": 37,
     "ytd_swim_distance_km": 32.4,
     "ytd_swims": 17,
     "all_time_distance_km": 6232.9,
@@ -4329,6 +4329,27 @@
     }
   ],
   "recent_runs": [
+    {
+      "id": 25377991957,
+      "name": "三重區 - 基礎訓練",
+      "date": "2026-12-13",
+      "time": "08:04",
+      "moving_time_sec": 3210,
+      "moving_time_hr": 0.9,
+      "avg_heartrate": 100,
+      "max_heartrate": 138,
+      "calories_kcal": 454,
+      "description": null,
+      "source": "garmin_connect",
+      "source_activity_type": "running",
+      "distance_km": 5.85,
+      "avg_speed_kmh": 6.2,
+      "polyline": null,
+      "elevation_m": 7,
+      "max_speed_kmh": 14.5,
+      "avg_pace_km": "9:43",
+      "avg_cadence_spm": 120
+    },
     {
       "id": 25178930258,
       "name": "跑步機",
@@ -9046,8 +9067,8 @@
         "count": 3
       },
       "run": {
-        "distance_km": 0,
-        "count": 0
+        "distance_km": 5.8,
+        "count": 1
       },
       "swim": {
         "distance_km": 0,
@@ -9064,8 +9085,8 @@
   "monthly_summary": {
     "ride_km": 62.3,
     "ride_hr": 3.4,
-    "run_km": 0,
-    "run_hr": 0.0,
+    "run_km": 5.8,
+    "run_hr": 0.9,
     "swim_m": 0,
     "swim_hr": 0.0,
     "weight_count": 4,
@@ -9080,7 +9101,7 @@
       "status": "warning"
     },
     "run": {
-      "count": 0,
+      "count": 1,
       "target": 4,
       "status": "danger"
     },
@@ -9110,8 +9131,8 @@
     },
     "run": {
       "done": false,
-      "distance_km": 0,
-      "moving_time_hr": 0.0,
+      "distance_km": 5.8,
+      "moving_time_hr": 0.9,
       "target_km": 10,
       "target_hr": 1
     },
