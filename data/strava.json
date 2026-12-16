@@ -1,20 +1,48 @@
 {
   "source": "garmin_connect",
-  "updated_at": "2026-12-15T19:55:21.811577Z",
+  "updated_at": "2026-12-16T01:59:09.689493Z",
   "summary": {
-    "ytd_distance_km": 3681.2,
-    "ytd_elevation_m": 32901,
-    "ytd_rides": 77,
-    "ytd_moving_time_hr": 158.4,
+    "ytd_distance_km": 3682.8,
+    "ytd_elevation_m": 32904,
+    "ytd_rides": 78,
+    "ytd_moving_time_hr": 158.5,
     "ytd_run_distance_km": 359.4,
     "ytd_runs": 37,
     "ytd_swim_distance_km": 32.4,
     "ytd_swims": 17,
-    "all_time_distance_km": 6232.9,
-    "all_time_rides": 154,
-    "all_time_elevation_m": 57668
+    "all_time_distance_km": 6234.5,
+    "all_time_rides": 155,
+    "all_time_elevation_m": 57671
   },
   "recent_rides": [
+    {
+      "id": 25408040349,
+      "name": "內湖區 公路車",
+      "date": "2026-12-16",
+      "time": "05:27",
+      "moving_time_sec": 370,
+      "moving_time_hr": 0.1,
+      "avg_heartrate": 84,
+      "max_heartrate": 114,
+      "calories_kcal": 35,
+      "description": null,
+      "source": "garmin_connect",
+      "source_activity_type": "road_biking",
+      "distance_km": 1.57,
+      "avg_speed_kmh": 11.3,
+      "polyline": null,
+      "elevation_m": 3,
+      "avg_cadence_rpm": 52,
+      "avg_watts": 45,
+      "max_watts": 214,
+      "np_watts": 68,
+      "trainer": false,
+      "sport_type": "Ride",
+      "if_score": 0.286,
+      "tss": 1,
+      "top_laps": [],
+      "route_stream": []
+    },
     {
       "id": 25325926232,
       "name": "內湖區 公路車",
@@ -6314,6 +6342,23 @@
   ],
   "recent_weights": [
     {
+      "id": 25409352483,
+      "name": "肌力訓練",
+      "date": "2026-12-16",
+      "time": "07:20",
+      "moving_time_sec": 2137,
+      "moving_time_hr": 0.6,
+      "avg_heartrate": 83,
+      "max_heartrate": 153,
+      "calories_kcal": 281,
+      "description": null,
+      "source": "garmin_connect",
+      "source_activity_type": "strength_training",
+      "total_sets": 17,
+      "total_reps": 228,
+      "total_volume": null
+    },
+    {
       "id": 25348289690,
       "name": "肌力訓練",
       "date": "2026-12-10",
@@ -9062,9 +9107,9 @@
     {
       "month": "2026-12",
       "ride": {
-        "distance_km": 62.3,
-        "elevation_m": 1387,
-        "count": 3
+        "distance_km": 63.9,
+        "elevation_m": 1390,
+        "count": 4
       },
       "run": {
         "distance_km": 5.8,
@@ -9075,7 +9120,7 @@
         "count": 0
       },
       "weight_training": {
-        "count": 4
+        "count": 5
       },
       "hyrox": {
         "count": 3
@@ -9083,22 +9128,22 @@
     }
   ],
   "monthly_summary": {
-    "ride_km": 62.3,
-    "ride_hr": 3.4,
+    "ride_km": 63.9,
+    "ride_hr": 3.5,
     "run_km": 5.8,
     "run_hr": 0.9,
     "swim_m": 0,
     "swim_hr": 0.0,
-    "weight_count": 4,
-    "weight_hr": 2.8,
+    "weight_count": 5,
+    "weight_hr": 3.4,
     "hyrox_count": 3,
     "hyrox_hr": 3.2
   },
   "monthly_goals": {
     "ride": {
-      "count": 3,
+      "count": 4,
       "target": 4,
-      "status": "warning"
+      "status": "done"
     },
     "run": {
       "count": 1,
@@ -9111,9 +9156,9 @@
       "status": "danger"
     },
     "weight": {
-      "count": 4,
+      "count": 5,
       "target": 10,
-      "status": "danger"
+      "status": "warning"
     },
     "hyrox": {
       "count": 3,
@@ -9124,8 +9169,8 @@
   "weekly_quest": {
     "ride": {
       "done": false,
-      "distance_km": 0,
-      "moving_time_hr": 0.0,
+      "distance_km": 1.6,
+      "moving_time_hr": 0.1,
       "target_km": 30,
       "target_hr": 1
     },
@@ -9144,8 +9189,8 @@
       "target_hr": 1
     },
     "weight": {
-      "done": false,
-      "count": 0,
+      "done": true,
+      "count": 1,
       "target": 1,
       "parts": {
         "chest": false,
