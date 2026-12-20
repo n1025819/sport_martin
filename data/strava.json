@@ -1,6 +1,6 @@
 {
   "source": "garmin_connect",
-  "updated_at": "2026-12-20T11:44:48.257683Z",
+  "updated_at": "2026-12-20T16:33:47.440302Z",
   "summary": {
     "ytd_distance_km": 3682.8,
     "ytd_elevation_m": 32904,
@@ -9220,8 +9220,8 @@
   "weekly_quest": {
     "ride": {
       "done": false,
-      "distance_km": 1.6,
-      "moving_time_hr": 0.1,
+      "distance_km": 0,
+      "moving_time_hr": 0.0,
       "target_km": 30,
       "target_hr": 1
     },
@@ -9240,8 +9240,8 @@
       "target_hr": 1
     },
     "weight": {
-      "done": true,
-      "count": 3,
+      "done": false,
+      "count": 0,
       "target": 1,
       "parts": {
         "chest": false,
@@ -9252,8 +9252,8 @@
       }
     },
     "hyrox": {
-      "done": true,
-      "count": 1,
+      "done": false,
+      "count": 0,
       "target": 1
     }
   },
