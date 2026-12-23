@@ -1,6 +1,6 @@
 {
   "source": "garmin_connect",
-  "updated_at": "2026-12-23T06:46:11.373441Z",
+  "updated_at": "2026-12-23T13:15:25.410888Z",
   "summary": {
     "ytd_distance_km": 3682.8,
     "ytd_elevation_m": 32904,
@@ -8452,6 +8452,23 @@
   ],
   "recent_hyrox": [
     {
+      "id": 25482229605,
+      "name": "Hyrox訓練",
+      "date": "2026-12-23",
+      "time": "18:20",
+      "moving_time_sec": 3749,
+      "moving_time_hr": 1.0,
+      "avg_heartrate": 103,
+      "max_heartrate": 165,
+      "calories_kcal": 437,
+      "description": null,
+      "source": "garmin_connect",
+      "source_activity_type": "strength_training",
+      "total_sets": 1,
+      "total_reps": 0,
+      "total_volume": null
+    },
+    {
       "id": 25423014759,
       "name": "Hyrox訓練",
       "date": "2026-12-17",
@@ -9208,7 +9225,7 @@
         "count": 9
       },
       "hyrox": {
-        "count": 4
+        "count": 5
       }
     }
   ],
@@ -9221,8 +9238,8 @@
     "swim_hr": 0.0,
     "weight_count": 9,
     "weight_hr": 6.3,
-    "hyrox_count": 4,
-    "hyrox_hr": 4.2
+    "hyrox_count": 5,
+    "hyrox_hr": 5.3
   },
   "monthly_goals": {
     "ride": {
@@ -9246,7 +9263,7 @@
       "status": "warning"
     },
     "hyrox": {
-      "count": 4,
+      "count": 5,
       "target": 4,
       "status": "done"
     }
@@ -9286,8 +9303,8 @@
       }
     },
     "hyrox": {
-      "done": false,
-      "count": 0,
+      "done": true,
+      "count": 1,
       "target": 1
     }
   },
