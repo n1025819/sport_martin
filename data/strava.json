@@ -1,6 +1,6 @@
 {
   "source": "garmin_connect",
-  "updated_at": "2026-12-22T20:41:09.605411Z",
+  "updated_at": "2026-12-23T06:46:11.373441Z",
   "summary": {
     "ytd_distance_km": 3682.8,
     "ytd_elevation_m": 32904,
@@ -6342,6 +6342,23 @@
   ],
   "recent_weights": [
     {
+      "id": 25479037293,
+      "name": "肌力訓練",
+      "date": "2026-12-23",
+      "time": "08:14",
+      "moving_time_sec": 2969,
+      "moving_time_hr": 0.8,
+      "avg_heartrate": 76,
+      "max_heartrate": 164,
+      "calories_kcal": 193,
+      "description": null,
+      "source": "garmin_connect",
+      "source_activity_type": "strength_training",
+      "total_sets": 8,
+      "total_reps": 146,
+      "total_volume": null
+    },
+    {
       "id": 25468464407,
       "name": "肌力訓練",
       "date": "2026-12-22",
@@ -9188,7 +9205,7 @@
         "count": 0
       },
       "weight_training": {
-        "count": 8
+        "count": 9
       },
       "hyrox": {
         "count": 4
@@ -9202,8 +9219,8 @@
     "run_hr": 0.9,
     "swim_m": 0,
     "swim_hr": 0.0,
-    "weight_count": 8,
-    "weight_hr": 5.5,
+    "weight_count": 9,
+    "weight_hr": 6.3,
     "hyrox_count": 4,
     "hyrox_hr": 4.2
   },
@@ -9224,7 +9241,7 @@
       "status": "danger"
     },
     "weight": {
-      "count": 8,
+      "count": 9,
       "target": 10,
       "status": "warning"
     },
@@ -9258,7 +9275,7 @@
     },
     "weight": {
       "done": true,
-      "count": 1,
+      "count": 2,
       "target": 1,
       "parts": {
         "chest": false,
