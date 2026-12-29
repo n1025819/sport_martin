@@ -1,6 +1,6 @@
 {
   "source": "garmin_connect",
-  "updated_at": "2026-12-29T00:03:45.803025Z",
+  "updated_at": "2026-12-29T07:49:14.395745Z",
   "summary": {
     "ytd_distance_km": 3705.9,
     "ytd_elevation_m": 33416,
@@ -6370,6 +6370,40 @@
   ],
   "recent_weights": [
     {
+      "id": 25539491747,
+      "name": "肌力訓練",
+      "date": "2026-12-29",
+      "time": "08:16",
+      "moving_time_sec": 2934,
+      "moving_time_hr": 0.8,
+      "avg_heartrate": 87,
+      "max_heartrate": 149,
+      "calories_kcal": 309,
+      "description": null,
+      "source": "garmin_connect",
+      "source_activity_type": "strength_training",
+      "total_sets": 10,
+      "total_reps": 103,
+      "total_volume": null
+    },
+    {
+      "id": 25539491524,
+      "name": "重量訓練_胸",
+      "date": "2026-12-28",
+      "time": "08:40",
+      "moving_time_sec": 1923,
+      "moving_time_hr": 0.5,
+      "avg_heartrate": 97,
+      "max_heartrate": 147,
+      "calories_kcal": 216,
+      "description": null,
+      "source": "garmin_connect",
+      "source_activity_type": "strength_training",
+      "total_sets": 5,
+      "total_reps": 61,
+      "total_volume": null
+    },
+    {
       "id": 25479037293,
       "name": "肌力訓練",
       "date": "2026-12-23",
@@ -9250,7 +9284,7 @@
         "count": 0
       },
       "weight_training": {
-        "count": 9
+        "count": 11
       },
       "hyrox": {
         "count": 5
@@ -9264,8 +9298,8 @@
     "run_hr": 0.9,
     "swim_m": 0,
     "swim_hr": 0.0,
-    "weight_count": 9,
-    "weight_hr": 6.3,
+    "weight_count": 11,
+    "weight_hr": 7.7,
     "hyrox_count": 5,
     "hyrox_hr": 5.3
   },
@@ -9286,9 +9320,9 @@
       "status": "danger"
     },
     "weight": {
-      "count": 9,
+      "count": 11,
       "target": 10,
-      "status": "warning"
+      "status": "done"
     },
     "hyrox": {
       "count": 5,
@@ -9319,11 +9353,11 @@
       "target_hr": 1
     },
     "weight": {
-      "done": false,
-      "count": 0,
+      "done": true,
+      "count": 2,
       "target": 1,
       "parts": {
-        "chest": false,
+        "chest": true,
         "back": false,
         "legs": false,
         "shoulders": false,
